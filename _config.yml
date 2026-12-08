@@ -49,3 +49,5 @@ exclude:
   - Gemfile.lock
   - vendor/
 
+url: "https://lg668-web.github.io"
+baseurl: "/portfolio"

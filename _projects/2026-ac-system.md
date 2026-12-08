@@ -25,7 +25,7 @@ The project explores how refrigerant properties influence system performance, en
 
 ## Full Project
 
-[View Report](</assets/MAE 2210 portfolio.pdf>)
+[View Report]({{ '/assets/MAE%202210%20portfolio.pdf' | relative_url }})
 
 
 
